@@ -36,20 +36,3 @@ I also write about AI engineering, agents, LLM workflows, and developments in th
 ## Education
 
 **Georgia Institute of Technology** · Master of Science in Computer Science, specialization in Artificial Intelligence · **2026**
-
----
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/vinayanand3/vinayanand3/output/github-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/vinayanand3/vinayanand3/output/github-snake.svg"
-  />
-  <img
-    alt="Snake animation of Vinay's GitHub contributions"
-    src="https://raw.githubusercontent.com/vinayanand3/vinayanand3/output/github-snake.svg"
-  />
-</picture>
